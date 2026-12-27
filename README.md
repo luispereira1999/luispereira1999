@@ -1,4 +1,4 @@
-## Olá! Chamo-me Luís e sou Programador Full-Stack 👋
+## Olá! Chamo-me Luís e sou engenheiro de software full-stack 👋
 
 [![Website](https://img.shields.io/website-up-down-green-red/http/monip.org.svg?label=LUISPEREIRALABS.com)](https://luispereiralabs.com)
 
