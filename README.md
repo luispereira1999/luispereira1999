@@ -8,7 +8,7 @@
   <a href="mailto:info@luispereiralabs.com"><img src="https://img.shields.io/badge/Email-392358?style=for-the-badge" alt="Email"></a>
 </p>
 
-Desenvolvo aplicações para web, telemóvel e computador, e também jogos. Trabalho sobretudo com JavaScript, TypeScript, React e Node.js. Estou a fazer o mestrado em Engenharia Informática.
+Desenvolvo aplicações para web, telemóvel e computador, e também jogos. Trabalho sobretudo com JavaScript, TypeScript, React e Node.js. Também já fiz investigação em inteligência artificial, com Python. Estou a fazer o mestrado em Engenharia Informática.
 
 ## Projetos em destaque
 
