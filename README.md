@@ -1,6 +1,6 @@
 <h1 align="center">Olá! 👋 Chamo-me Luís</h1>
 
-<p align="center">Engenheiro de software full-stack.</p>
+<h3 align="center">Software Engineer</h3>
 
 <p align="center">
   <a href="https://luispereiralabs.com"><img src="https://img.shields.io/badge/Portfolio-b31ccf?style=for-the-badge" alt="Portfolio"></a>
